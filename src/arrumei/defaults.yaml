@@ -1,0 +1,41 @@
+# Regras do arrumei: extensão -> categoria (nome da subpasta).
+#
+# Para personalizar, salve este conteúdo em um arquivo, edite e use:
+#     arrumei ~/Downloads --config minhas-regras.yaml
+# Um arquivo ".arrumei.yaml" dentro da pasta alvo também é lido automaticamente.
+#
+#   extend_defaults: true   -> suas categorias são mescladas às padrão
+#                              (a lista de uma categoria substitui a padrão
+#                              e a extensão sai de qualquer outra categoria)
+#   extend_defaults: false  -> apenas as categorias deste arquivo são usadas
+
+extend_defaults: true
+
+# Pasta para arquivos cuja extensão não está em nenhuma categoria.
+fallback: Outros
+
+# Pasta que recebe as duplicatas quando se usa --move-duplicates.
+duplicates_folder: _Duplicados
+
+# Padrões glob de arquivos que nunca devem ser movidos (ex.: "*.torrent").
+ignore: []
+
+categories:
+  Imagens:
+    [jpg, jpeg, png, gif, bmp, tif, tiff, webp, avif, heic, heif, svg, ico,
+     raw, cr2, cr3, nef, arw, dng, orf, rw2, psd, xcf, ai, eps]
+  Documentos:
+    [pdf, doc, docx, odt, rtf, txt, md, tex, epub, mobi, azw3, djvu,
+     xls, xlsx, ods, csv, tsv, ppt, pptx, odp, pages, numbers, key]
+  Vídeos:
+    [mp4, m4v, mkv, avi, mov, wmv, flv, webm, mpg, mpeg, 3gp, mts, m2ts, vob, ogv]
+  Áudio:
+    [mp3, wav, flac, aac, ogg, oga, opus, m4a, wma, aiff, aif, alac, mid, midi, amr]
+  Compactados:
+    [zip, rar, 7z, tar, gz, tgz, bz2, tbz2, xz, txz, zst, lz, lzma, cab, iso, dmg,
+     tar.gz, tar.bz2, tar.xz, tar.zst]
+  Código:
+    [py, ipynb, js, mjs, cjs, ts, jsx, tsx, java, kt, kts, scala, c, h, cpp, hpp,
+     cc, cs, go, rs, rb, php, swift, dart, lua, r, pl, sh, bash, zsh, fish, ps1,
+     bat, cmd, sql, html, htm, css, scss, sass, less, vue, svelte, json, yaml, yml,
+     toml, ini, xml]
